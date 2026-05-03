@@ -5,6 +5,7 @@ It connects with an AI model (Gemini/OpenAI) to respond to user messages in real
 
 The project is designed to be beginner-friendly while still showing how real-world AI bots are built and deployed.
 
+
 ---
 ## Features
 
